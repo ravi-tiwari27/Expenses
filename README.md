@@ -1,2 +1,2 @@
-# Expenses
-Managing expenses with the AI
+# Expenses 
+I am using this repository to learn Git and Github.
